@@ -22,6 +22,8 @@ Simon’s unary language has polynomial quantum query and decoding cost relative
 
 The Shor integration connects an executable Euclidean decoder to Fourier sampling and bounds the logical gate count of the same compiled circuit. The classical reduction proves the success fraction for arbitrary odd composite moduli, including those with more than two distinct prime factors. [Order finding](../../integrations/forshor/FQChemForShor/OrderFinding.lean) · [Factoring reduction](FactoringReduction.lean)
 
+This uses ForShor's circuit and finite-matrix semantics, not quantum Hoare logic. The [program-verification reference map](../../docs/theorems/QuantumProgramVerification.md) traces the proof boundary and identifies DeepMind's Hoare-logic framework and chemistry specifications as candidates for future reuse, not existing proof dependencies.
+
 ## Ground energy and verifier circuits
 
 - **Kitaev history Hamiltonian.** An amplified verifier circuit maps to a serialized five-local Hamiltonian with disjoint YES and NO ground-energy thresholds, an inverse-polynomial promise gap and a polynomial-size description. An accurate preparer and energy measurement suffice to decide this promise. For ordinary decision circuits, explicit majority amplification takes acceptance ≥2/3 or ≤1/3 to the required history-state promise with polynomial growth. The integration documents the precise circuit promise, resource counts and scope of the formal complexity result. [Bounded-error proof](../../integrations/qatlib/FQChemKitaev/BoundedErrorReduction.lean) · [Lean 4.35 package](../../integrations/qatlib/) · [Kitaev, Shen and Vyalyi](https://doi.org/10.1090/gsm/047)

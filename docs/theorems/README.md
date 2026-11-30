@@ -7,6 +7,7 @@ For offline use, download the [standalone atlas](https://raw.githubusercontent.c
 - [fqchem theorem graphs by module](https://github.com/the-matter-lab/fqchem/blob/atlas/docs/theorems/library.md)
 - [Qatlib integration theorem graphs by module](https://github.com/the-matter-lab/fqchem/blob/atlas/docs/theorems/kitaev.md)
 - [Scope and references for the complexity results](../../FQChem/Complexity/README.md)
+- [Shor's proof method and a quantum Hoare logic reuse roadmap](QuantumProgramVerification.md)
 
 ## Papers and outstanding proofs
 
