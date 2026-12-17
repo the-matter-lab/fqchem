@@ -30,3 +30,15 @@ rev = "v0.1.0"
 ```
 
 [Build and audit](docs/theorems/README.md#rebuilding) · [Qatlib integration](integrations/qatlib/) · [DFT proofs by Marques](https://github.com/hyllios/lean_dft/tree/b9065256a6ddb1a7a4e1df3fbbf49a9a3fd546a4) · [Influence bounds by Turturean](https://github.com/physical-superintelligence/aaronson-ambainis/tree/2a6ceaef872ae993708950f951989134084b851a)
+
+## Citation
+
+If you use fqchem in your work, please cite it:
+
+```bibtex
+@software{fqchem,
+  author = {Mantilla Calderón, Luis},
+  title  = {{fqchem}},
+  url    = {https://github.com/the-matter-lab/fqchem}
+}
+```
