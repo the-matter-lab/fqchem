@@ -31,6 +31,10 @@ rev = "v0.1.0"
 
 [Build and audit](docs/theorems/README.md#rebuilding) · [Qatlib integration](integrations/qatlib/) · [DFT proofs by Marques](https://github.com/hyllios/lean_dft/tree/b9065256a6ddb1a7a4e1df3fbbf49a9a3fd546a4) · [Influence bounds by Turturean](https://github.com/physical-superintelligence/aaronson-ambainis/tree/2a6ceaef872ae993708950f951989134084b851a)
 
+## Acknowledgements
+
+We thank the authors of the Lean 4 projects used in our [integrations](integrations/): [ForShor](https://github.com/VerifiedQC/ForShor) for its formalization of Shor’s algorithm, [Qatlib](https://github.com/quantum-atlas-ai/qatlib) for its quantum algorithm proofs, and David Turturean for his [formalization of the Aaronson–Ambainis influence bounds](https://github.com/physical-superintelligence/aaronson-ambainis).
+
 ## Citation
 
 If you use fqchem in your work, please cite it:
